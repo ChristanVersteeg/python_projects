@@ -3,4 +3,6 @@ __pycache__/
 *.exe
 /PDFModifiers/images
 /BackgroundRemover/input
+/BackgroundRemover/input 2
 /BackgroundRemover/processed_outputs
+/BackgroundRemover/output 2
